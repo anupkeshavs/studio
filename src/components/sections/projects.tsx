@@ -1,0 +1,90 @@
+import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import Link from 'next/link';
+import { Github, ExternalLink } from 'lucide-react';
+import Image from 'next/image';
+
+const projects = [
+  {
+    title: 'E-Commerce Platform',
+    description: 'A full-featured e-commerce website with a modern UI, product management, shopping cart, and secure checkout process.',
+    image: 'https://placehold.co/600x400.png',
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Stripe'],
+    codeLink: '#',
+    demoLink: '#',
+    aiHint: 'e-commerce website',
+  },
+  {
+    title: 'Task Management App',
+    description: 'A collaborative task management application that helps teams stay organized and productive with features like boards, lists, and cards.',
+    image: 'https://placehold.co/600x400.png',
+    stack: ['React', 'Firebase', 'Redux', 'Material-UI'],
+    codeLink: '#',
+    demoLink: '#',
+    aiHint: 'task management',
+  },
+  {
+    title: 'Personal Blog Engine',
+    description: 'A lightweight and fast blog engine built with a static site generator, featuring markdown support and a customizable theme.',
+    image: 'https://placehold.co/600x400.png',
+    stack: ['Gatsby', 'GraphQL', 'Netlify CMS', 'Styled Components'],
+    codeLink: '#',
+    demoLink: '#',
+    aiHint: 'personal blog',
+  },
+];
+
+export default function Projects() {
+  return (
+    <section id="projects" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="flex flex-col items-center justify-center space-y-4 text-center">
+          <div className="space-y-2">
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">My Projects</h2>
+            <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+              Here are some of the projects I&apos;ve worked on. Feel free to explore them.
+            </p>
+          </div>
+        </div>
+        <div className="grid gap-8 mt-12 md:grid-cols-2 lg:grid-cols-3">
+          {projects.map((project, index) => (
+            <Card key={index} className="flex flex-col">
+              <CardHeader>
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  width={600}
+                  height={400}
+                  className="rounded-t-lg object-cover"
+                  data-ai-hint={project.aiHint}
+                />
+                <CardTitle className="mt-4">{project.title}</CardTitle>
+                <CardDescription>{project.description}</CardDescription>
+              </CardHeader>
+              <CardContent className="flex-grow">
+                <div className="flex flex-wrap gap-2">
+                  {project.stack.map((tech) => (
+                    <Badge key={tech} variant="secondary">{tech}</Badge>
+                  ))}
+                </div>
+              </CardContent>
+              <CardFooter className="flex justify-start gap-4">
+                <Button asChild variant="outline">
+                  <Link href={project.codeLink} target="_blank">
+                    <Github className="mr-2 h-4 w-4" /> View Code
+                  </Link>
+                </Button>
+                <Button asChild>
+                  <Link href={project.demoLink} target="_blank">
+                    <ExternalLink className="mr-2 h-4 w-4" /> Live Demo
+                  </Link>
+                </Button>
+              </CardFooter>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
