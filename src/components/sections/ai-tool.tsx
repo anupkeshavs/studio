@@ -69,17 +69,17 @@ export default function AiTool() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Personalized Message Generator</h2>
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Chat with my AI</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Use AI to craft a personalized message summarizing your skills and experience for any audience.
+              Have a conversation with my AI assistant. Ask about my skills, projects, or anything else!
             </p>
           </div>
         </div>
         <div className="mx-auto max-w-4xl mt-12">
           <Card>
             <CardHeader>
-              <CardTitle>Create Your Message</CardTitle>
-              <CardDescription>Fill in your details and let the AI do the rest.</CardDescription>
+              <CardTitle>AI Assistant</CardTitle>
+              <CardDescription>This is a placeholder for a chat interface. For now, you can use the form below to generate a personalized message.</CardDescription>
             </CardHeader>
             <CardContent>
               <Form {...form}>
@@ -150,7 +150,7 @@ export default function AiTool() {
               {generatedMessage && (
                 <div className="mt-8">
                   <h3 className="text-lg font-semibold mb-2 font-headline">Generated Message:</h3>
-                  <Card className="relative bg-background">
+                  <Card className="relative bg-background/50">
                     <CardContent className="p-6">
                       <p className="whitespace-pre-wrap">{generatedMessage}</p>
                       <Button variant="ghost" size="icon" className="absolute top-2 right-2" onClick={handleCopy}>
