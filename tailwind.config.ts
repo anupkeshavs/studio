@@ -18,7 +18,7 @@ export default {
     extend: {
       fontFamily: {
         body: ['var(--font-nunito)', 'sans-serif'],
-        headline: ['var(--font-nunito)', 'sans-serif'],
+        headline: ['var(--font-lato)', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
