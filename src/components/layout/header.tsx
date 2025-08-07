@@ -58,9 +58,9 @@ export default function Header() {
         </div>
 
         <nav className="hidden flex-1 justify-center md:flex">
-          <div className="flex items-center gap-6 font-display font-bold">
+          <div className="flex items-center gap-6 font-display font-bold text-lg">
             {navLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="relative text-lg font-medium text-foreground/80 transition-colors after:absolute after:bottom-[-2px] after:left-0 after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out after:content-[''] hover:text-primary hover:after:scale-x-100 dark:text-shadow-[0_0_8px_rgba(255,255,255,0.3)]" prefetch={false}>
+              <Link key={link.href} href={link.href} className="relative font-medium text-foreground/80 transition-colors after:absolute after:bottom-[-2px] after:left-0 after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out after:content-[''] hover:text-primary hover:after:scale-x-100 dark:text-shadow-[0_0_8px_rgba(255,255,255,0.3)]" prefetch={false}>
                 {link.label}
               </Link>
             ))}
@@ -70,9 +70,9 @@ export default function Header() {
         <div className="flex flex-1 items-center justify-end gap-4">
           <div className="hidden md:flex items-center gap-1 border border-border rounded-lg p-1">
             {socialLinks.map((link) => (
-              <Button key={link.label} variant="ghost" size="icon" className="h-8 w-8" asChild>
+              <Button key={link.label} variant="ghost" size="icon" className="h-8 w-8 group" asChild>
                 <Link href={link.href} target={link.label !== 'Email' ? '_blank' : undefined} rel={link.label !== 'Email' ? 'noopener noreferrer' : undefined}>
-                  {link.icon}
+                  <span className="group-hover:text-primary transition-colors">{link.icon}</span>
                   <span className="sr-only">{link.label}</span>
                 </Link>
               </Button>
