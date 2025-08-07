@@ -23,8 +23,8 @@ export default function Introduction() {
                 <Link href="#contact">Let's Collaborate</Link>
             </Button>
             <Button asChild variant="secondary" size="lg">
-              <Link href="#ai-tool">
-                <MessageCircle className="mr-2 h-4 w-4" /> Chat with my AI
+              <Link href="#contact">
+                <MessageCircle className="mr-2 h-4 w-4" /> Contact Me
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg">

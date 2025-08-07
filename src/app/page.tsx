@@ -8,7 +8,6 @@ import Certifications from '@/components/sections/certifications';
 import Experience from '@/components/sections/experience';
 import Contact from '@/components/sections/contact';
 import Footer from '@/components/layout/footer';
-import AiTool from '@/components/sections/ai-tool';
 
 export default function Home() {
   return (
@@ -22,7 +21,6 @@ export default function Home() {
         <Research />
         <Certifications />
         <Experience />
-        <AiTool />
         <Contact />
       </main>
       <Footer />
