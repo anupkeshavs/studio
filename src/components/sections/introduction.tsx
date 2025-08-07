@@ -11,7 +11,7 @@ export default function Introduction() {
             <h1 className="text-5xl font-bold tracking-tighter sm:text-7xl xl:text-8xl/none bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-400 font-display">
               Anup Keshav S
             </h1>
-            <p className="max-w-[700px] text-foreground/80 md:text-xl font-display">
+            <p className="max-w-[700px] text-foreground/80 md:text-xl font-display bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-400">
               CS Undergrad | AI/ML Specialist | Real-World Problem Solver
             </p>
             <p className="max-w-[700px] text-muted-foreground md:text-lg font-display">
