@@ -11,10 +11,10 @@ export default function Introduction() {
             <h1 className="text-5xl font-bold tracking-tighter sm:text-7xl xl:text-8xl/none bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-400 font-display">
               Anup Keshav S
             </h1>
-            <p className="max-w-[700px] text-foreground/80 md:text-xl font-medium">
+            <p className="max-w-[700px] text-foreground/80 md:text-xl font-display">
               CS Undergrad | AI/ML Specialist | Real-World Problem Solver
             </p>
-            <p className="max-w-[700px] text-muted-foreground md:text-lg font-medium">
+            <p className="max-w-[700px] text-muted-foreground md:text-lg font-display">
               Final-year B.Tech student at SRM University, passionate about applying AI and ML to solve real-world challenges. Proven experience in research, hackathons, and impactful projects.
             </p>
           </div>
