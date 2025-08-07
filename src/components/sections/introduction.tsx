@@ -12,7 +12,7 @@ export default function Introduction() {
               Anup Keshav S
             </h1>
             <p className="max-w-[700px] text-foreground/80 md:text-xl font-medium">
-              AI Innovator | Creative Technologist | Real-World Problem Solver
+              CS Undergrad | AI/ML Specialist | Real-World Problem Solver
             </p>
             <p className="max-w-[700px] text-muted-foreground md:text-lg font-medium">
               Final-year B.Tech student at SRM University, passionate about applying AI and ML to solve real-world challenges. Proven experience in research, hackathons, and impactful projects.
