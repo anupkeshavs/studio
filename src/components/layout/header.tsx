@@ -78,7 +78,7 @@ export default function Header() {
             <SheetContent side="right">
               <div className="grid gap-4 p-4">
                 <Link href="/" className="flex items-center gap-2 font-bold" prefetch={false}>
-                  <span className="text-lg font-headline">Anup Keshav S</span>
+                  <span className="text-lg font-display">Anup Keshav S</span>
                 </Link>
                 <nav className="grid gap-2">
                   {navLinks.map((link) => (

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
-import { Nunito, Lato } from 'next/font/google';
+import { Nunito, Lato, DM_Sans } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
 
 const nunito = Nunito({ 
@@ -14,6 +14,12 @@ const lato = Lato({
   subsets: ['latin'],
   variable: '--font-lato',
   weight: ['400', '700'],
+});
+
+const dmSans = DM_Sans({
+  subsets: ['latin'],
+  variable: '--font-dm-sans',
+  weight: ['400', '500', '700'],
 });
 
 
@@ -32,9 +38,9 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&family=Lato:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
       </head>
-      <body className={`font-body antialiased ${nunito.variable} ${lato.variable}`}>
+      <body className={`font-body antialiased ${nunito.variable} ${lato.variable} ${dmSans.variable}`}>
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
