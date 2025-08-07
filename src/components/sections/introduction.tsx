@@ -19,6 +19,11 @@ export default function Introduction() {
             </p>
           </div>
           <div className="flex flex-col gap-4 min-[400px]:flex-row">
+            <Button asChild size="lg">
+              <Link href="#contact">
+                <MessageCircle className="mr-2 h-4 w-4" /> Let's Collaborate
+              </Link>
+            </Button>
             <Button asChild variant="outline" size="lg">
               <Link href="#experience">
                 <FileText className="mr-2 h-4 w-4" /> View My Resume
