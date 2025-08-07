@@ -1,5 +1,4 @@
 import Header from '@/components/layout/header';
-import SocialSidebar from '@/components/layout/social-sidebar';
 import Introduction from '@/components/sections/introduction';
 import About from '@/components/sections/about';
 import Skills from '@/components/sections/skills';
@@ -14,7 +13,6 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-dvh bg-background text-foreground">
       <Header />
-      <SocialSidebar />
       <main className="flex-1">
         <Introduction />
         <About />

@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, Moon, Sun } from 'lucide-react';
+import { Menu, Moon, Sun, Github, Linkedin, Mail } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
 
@@ -16,6 +16,24 @@ const navLinks = [
   { href: '#certifications', label: 'Certifications' },
   { href: '#experience', label: 'Experience' },
   { href: '#contact', label: 'Contact' },
+];
+
+const socialLinks = [
+  {
+    href: '#',
+    icon: <Github className="h-5 w-5" />,
+    label: 'GitHub',
+  },
+  {
+    href: '#',
+    icon: <Linkedin className="h-5 w-5" />,
+    label: 'LinkedIn',
+  },
+  {
+    href: 'mailto:example@example.com',
+    icon: <Mail className="h-5 w-5" />,
+    label: 'Email',
+  },
 ];
 
 export default function Header() {
@@ -33,14 +51,21 @@ export default function Header() {
   return (
     <header className={`sticky top-0 z-50 w-full transition-all duration-300 ${isScrolled ? 'bg-background/80 backdrop-blur-md shadow-md' : 'bg-transparent'}`}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-        <div className="flex-1 md:flex-none">
-          {/* Intentionally left blank for spacing */}
+        <div className="flex items-center gap-2">
+           {socialLinks.map((link) => (
+            <Button key={link.label} variant="outline" size="icon" asChild>
+              <Link href={link.href} target={link.label !== 'Email' ? '_blank' : undefined} rel={link.label !== 'Email' ? 'noopener noreferrer' : undefined}>
+                {link.icon}
+                <span className="sr-only">{link.label}</span>
+              </Link>
+            </Button>
+          ))}
         </div>
 
         <nav className="hidden flex-1 justify-center md:flex">
           <div className="flex items-center gap-6 font-display font-bold">
             {navLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="relative text-base font-medium text-foreground/80 transition-colors after:absolute after:bottom-[-2px] after:left-0 after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out after:content-[''] hover:text-primary hover:after:scale-x-100 dark:text-shadow-[0_0_8px_rgba(255,255,255,0.3)]" prefetch={false}>
+              <Link key={link.href} href={link.href} className="relative text-lg font-medium text-foreground/80 transition-colors after:absolute after:bottom-[-2px] after:left-0 after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out after:content-[''] hover:text-primary hover:after:scale-x-100 dark:text-shadow-[0_0_8px_rgba(255,255,255,0.3)]" prefetch={false}>
                 {link.label}
               </Link>
             ))}
@@ -87,6 +112,16 @@ export default function Header() {
                     </Link>
                   ))}
                 </nav>
+                 <div className="flex items-center justify-center gap-2 pt-4">
+                    {socialLinks.map((link) => (
+                      <Button key={link.label} variant="outline" size="icon" asChild>
+                        <Link href={link.href} target={link.label !== 'Email' ? '_blank' : undefined} rel={link.label !== 'Email' ? 'noopener noreferrer' : undefined}>
+                          {link.icon}
+                          <span className="sr-only">{link.label}</span>
+                        </Link>
+                      </Button>
+                    ))}
+                  </div>
               </div>
             </SheetContent>
           </Sheet>
