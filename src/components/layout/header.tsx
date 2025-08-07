@@ -40,7 +40,7 @@ export default function Header() {
         <nav className="hidden flex-1 justify-center md:flex">
           <div className="flex items-center gap-6 font-display font-bold">
             {navLinks.map((link) => (
-              <Link key={link.href} href={link.href} className="relative text-sm font-medium text-foreground/80 transition-colors after:absolute after:bottom-[-2px] after:left-0 after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out after:content-[''] hover:text-primary hover:after:scale-x-100" prefetch={false}>
+              <Link key={link.href} href={link.href} className="relative text-base font-medium text-foreground/80 transition-colors after:absolute after:bottom-[-2px] after:left-0 after:h-0.5 after:w-full after:scale-x-0 after:bg-primary after:transition-transform after:duration-300 after:ease-in-out after:content-[''] hover:text-primary hover:after:scale-x-100 dark:text-shadow-[0_0_8px_rgba(255,255,255,0.3)]" prefetch={false}>
                 {link.label}
               </Link>
             ))}

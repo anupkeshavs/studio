@@ -1,4 +1,5 @@
 import type {Config} from 'tailwindcss';
+const { fontFamily } = require("tailwindcss/defaultTheme")
 
 export default {
   darkMode: ['class'],
@@ -91,7 +92,24 @@ export default {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
       },
+      textShadow: {
+        DEFAULT: '0 2px 4px rgba(0,0,0,0.10)',
+        sm: '0 1px 2px rgba(0,0,0,0.05)',
+        lg: '0 8px 16px rgba(0,0,0,0.10)',
+      },
     },
   },
-  plugins: [require('tailwindcss-animate')],
+  plugins: [
+    require('tailwindcss-animate'),
+    function ({ addUtilities, theme, e }: any) {
+      const newUtilities: { [key: string]: any } = {};
+      Object.entries(theme('textShadow')).forEach(([key, value]) => {
+        const className = key === 'DEFAULT' ? 'text-shadow' : `text-shadow-${key}`;
+        newUtilities[`.${e(className)}`] = {
+          textShadow: value,
+        };
+      });
+      addUtilities(newUtilities, ['responsive', 'hover']);
+    },
+  ],
 } satisfies Config;
