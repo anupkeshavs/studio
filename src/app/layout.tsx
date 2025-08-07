@@ -1,14 +1,14 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
-import { Montserrat, Roboto } from 'next/font/google';
+import { Playfair_Display, PT_Sans } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
 
-const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-montserrat' });
-const roboto = Roboto({
+const playfairDisplay = Playfair_Display({ subsets: ['latin'], variable: '--font-playfair-display' });
+const ptSans = PT_Sans({
   subsets: ['latin'],
-  variable: '--font-roboto',
-  weight: ['400', '500', '700'],
+  variable: '--font-pt-sans',
+  weight: ['400', '700'],
 });
 
 export const metadata: Metadata = {
@@ -26,9 +26,9 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet" />
       </head>
-      <body className={`font-body antialiased ${roboto.variable} ${montserrat.variable}`}>
+      <body className={`font-body antialiased ${ptSans.variable} ${playfairDisplay.variable}`}>
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
