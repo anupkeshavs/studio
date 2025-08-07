@@ -18,7 +18,7 @@ const lato = Lato({
 
 
 export const metadata: Metadata = {
-  title: 'Pooja J | AI Portfolio',
+  title: 'Anup Keshav S | AI Portfolio',
   description: 'AI Innovator, Creative Technologist, and Real-World Problem Solver.',
 };
 

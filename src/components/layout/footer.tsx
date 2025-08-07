@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer className="bg-secondary/50 py-6">
       <div className="container mx-auto px-4 md:px-6 flex flex-col sm:flex-row items-center justify-between">
-        <p className="text-sm text-muted-foreground">&copy; {year} Pooja J. All rights reserved.</p>
+        <p className="text-sm text-muted-foreground">&copy; {year} Anup Keshav S. All rights reserved.</p>
         <div className="flex items-center gap-2 mt-4 sm:mt-0">
           <Button variant="ghost" size="icon" asChild>
             <Link href="#" target="_blank" rel="noopener noreferrer">

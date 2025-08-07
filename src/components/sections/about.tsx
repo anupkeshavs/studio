@@ -17,7 +17,7 @@ export default function About() {
           <div className="flex items-center justify-center">
             <Image
               src="https://placehold.co/500x500.png"
-              alt="Pooja J"
+              alt="Anup Keshav S"
               width={500}
               height={500}
               className="mx-auto aspect-square overflow-hidden rounded-xl object-cover"

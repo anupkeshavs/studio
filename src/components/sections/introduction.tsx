@@ -9,7 +9,7 @@ export default function Introduction() {
         <div className="flex flex-col items-center space-y-6 text-center">
           <div className="space-y-4">
             <h1 className="text-5xl font-bold tracking-tighter sm:text-7xl xl:text-8xl/none bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-400">
-              Pooja J
+              Anup Keshav S
             </h1>
             <p className="max-w-[700px] text-foreground/80 md:text-xl font-medium">
               AI Innovator | Creative Technologist | Real-World Problem Solver
