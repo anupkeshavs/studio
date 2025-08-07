@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Bot, Menu, Moon } from 'lucide-react';
+import { Menu, Moon } from 'lucide-react';
 
 const navLinks = [
   { href: '#about', label: 'About' },
@@ -30,9 +30,8 @@ export default function Header() {
   return (
     <header className={`sticky top-0 z-50 w-full transition-all duration-300 ${isScrolled ? 'bg-background/80 backdrop-blur-md shadow-md' : 'bg-transparent'}`}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-        <Link href="/" className="flex items-center gap-2 font-bold" prefetch={false}>
-          <Bot className="h-8 w-8 text-primary" />
-          <span className="sr-only">Pooja J</span>
+        <Link href="/" className="flex items-center gap-2 font-bold text-2xl font-headline text-primary" prefetch={false}>
+          Pooja J
         </Link>
         <div className="flex items-center gap-4">
           <nav className="hidden items-center gap-6 md:flex">
@@ -56,7 +55,6 @@ export default function Header() {
             <SheetContent side="right">
               <div className="grid gap-4 p-4">
                 <Link href="/" className="flex items-center gap-2 font-bold" prefetch={false}>
-                  <Bot className="h-6 w-6 text-primary" />
                   <span className="text-lg font-headline">Pooja J</span>
                 </Link>
                 <nav className="grid gap-2">
