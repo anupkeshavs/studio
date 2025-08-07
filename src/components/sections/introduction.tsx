@@ -22,11 +22,6 @@ export default function Introduction() {
             <Button asChild size="lg" className="bg-primary/80 hover:bg-primary">
                 <Link href="#contact">Let's Collaborate</Link>
             </Button>
-            <Button asChild variant="secondary" size="lg">
-              <Link href="#contact">
-                <MessageCircle className="mr-2 h-4 w-4" /> Contact Me
-              </Link>
-            </Button>
             <Button asChild variant="outline" size="lg">
               <Link href="#experience">
                 <FileText className="mr-2 h-4 w-4" /> View My Resume
