@@ -52,14 +52,9 @@ export default function Header() {
     <header className={`sticky top-0 z-50 w-full transition-all duration-300 ${isScrolled ? 'bg-background/80 backdrop-blur-md shadow-md' : 'bg-transparent'}`}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <div className="flex items-center gap-2">
-           {socialLinks.map((link) => (
-            <Button key={link.label} variant="outline" size="icon" asChild>
-              <Link href={link.href} target={link.label !== 'Email' ? '_blank' : undefined} rel={link.label !== 'Email' ? 'noopener noreferrer' : undefined}>
-                {link.icon}
-                <span className="sr-only">{link.label}</span>
-              </Link>
-            </Button>
-          ))}
+           <Link href="/" className="flex items-center gap-2 font-bold" prefetch={false}>
+              <span className="text-xl font-display font-bold">Anup Keshav S</span>
+            </Link>
         </div>
 
         <nav className="hidden flex-1 justify-center md:flex">
@@ -73,6 +68,16 @@ export default function Header() {
         </nav>
         
         <div className="flex flex-1 items-center justify-end gap-4">
+          <div className="hidden md:flex items-center gap-1 border border-border rounded-lg p-1">
+            {socialLinks.map((link) => (
+              <Button key={link.label} variant="ghost" size="icon" className="h-8 w-8" asChild>
+                <Link href={link.href} target={link.label !== 'Email' ? '_blank' : undefined} rel={link.label !== 'Email' ? 'noopener noreferrer' : undefined}>
+                  {link.icon}
+                  <span className="sr-only">{link.label}</span>
+                </Link>
+              </Button>
+            ))}
+          </div>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button variant="ghost" size="icon" className="group">
@@ -103,7 +108,7 @@ export default function Header() {
             <SheetContent side="right">
               <div className="grid gap-4 p-4">
                 <Link href="/" className="flex items-center gap-2 font-bold" prefetch={false}>
-                  <span className="text-lg font-display">Anup Keshav S</span>
+                  <span className="text-lg font-display font-bold">Anup Keshav S</span>
                 </Link>
                 <nav className="grid gap-2">
                   {navLinks.map((link) => (
