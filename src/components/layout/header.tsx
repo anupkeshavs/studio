@@ -51,10 +51,8 @@ export default function Header() {
   return (
     <header className={`sticky top-0 z-50 w-full transition-all duration-300 ${isScrolled ? 'bg-background/80 backdrop-blur-md shadow-md' : 'bg-transparent'}`}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
-        <div className="flex items-center gap-2">
-           <Link href="/" className="flex items-center gap-2 font-bold" prefetch={false}>
-              <span className="text-xl font-display font-bold">Anup Keshav S</span>
-            </Link>
+        <div className="flex-1">
+           {/* Placeholder for logo or name */}
         </div>
 
         <nav className="hidden flex-1 justify-center md:flex">
@@ -107,9 +105,9 @@ export default function Header() {
             </SheetTrigger>
             <SheetContent side="right">
               <div className="grid gap-4 p-4">
-                <Link href="/" className="flex items-center gap-2 font-bold" prefetch={false}>
-                  <span className="text-lg font-display font-bold">Anup Keshav S</span>
-                </Link>
+                <div className="flex items-center gap-2 font-bold">
+                  {/* Placeholder for logo or name */}
+                </div>
                 <nav className="grid gap-2">
                   {navLinks.map((link) => (
                     <Link key={link.href} href={link.href} className="block rounded-md px-3 py-2 text-sm font-medium hover:bg-accent" prefetch={false}>
