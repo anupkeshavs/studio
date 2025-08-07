@@ -31,22 +31,6 @@ export default function Header() {
     <header className={`sticky top-0 z-50 w-full transition-all duration-300 ${isScrolled ? 'bg-background/80 backdrop-blur-md shadow-md' : 'bg-transparent'}`}>
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center gap-2" prefetch={false}>
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="28"
-            height="28"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            className="h-8 w-8 text-primary"
-          >
-            <path d="M12 2a10 10 0 1 0 10 10" />
-            <path d="M12 2a5 5 0 1 0 5 5" />
-            <path d="M12 2a2.5 2.5 0 1 0 2.5 2.5" />
-          </svg>
            <span className="sr-only">AI Portfolio</span>
         </Link>
         <div className="flex items-center gap-4">
@@ -71,22 +55,6 @@ export default function Header() {
             <SheetContent side="right">
               <div className="grid gap-4 p-4">
                 <Link href="/" className="flex items-center gap-2 font-bold" prefetch={false}>
-                   <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      className="h-6 w-6 text-primary"
-                    >
-                      <path d="M12 2a10 10 0 1 0 10 10" />
-                      <path d="M12 2a5 5 0 1 0 5 5" />
-                      <path d="M12 2a2.5 2.5 0 1 0 2.5 2.5" />
-                    </svg>
                   <span className="text-lg font-headline">Pooja J</span>
                 </Link>
                 <nav className="grid gap-2">
