@@ -6,7 +6,7 @@ export default function About() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="space-y-4">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-600">About Me</h2>
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-400">About Me</h2>
             <p className="max-w-[600px] text-muted-foreground md:text-lg/relaxed">
               I am a passionate and driven final-year B.Tech student at SRM University with a strong foundation in Artificial Intelligence and Machine Learning. My journey in technology has been marked by a relentless curiosity and a desire to solve real-world problems through innovative and impactful projects.
             </p>
