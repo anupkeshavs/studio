@@ -14,14 +14,11 @@ export default function Introduction() {
             <p className="max-w-[700px] text-foreground/80 md:text-xl font-medium">
               AI Innovator | Creative Technologist | Real-World Problem Solver
             </p>
-            <p className="max-w-[700px] text-muted-foreground md:text-lg">
+            <p className="max-w-[700px] text-muted-foreground md:text-lg font-medium">
               Final-year B.Tech student at SRM University, passionate about applying AI and ML to solve real-world challenges. Proven experience in research, hackathons, and impactful projects.
             </p>
           </div>
           <div className="flex flex-col gap-4 min-[400px]:flex-row">
-            <Button asChild size="lg" className="bg-primary/80 hover:bg-primary">
-                <Link href="#contact">Let's Collaborate</Link>
-            </Button>
             <Button asChild variant="outline" size="lg">
               <Link href="#experience">
                 <FileText className="mr-2 h-4 w-4" /> View My Resume
