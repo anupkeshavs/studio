@@ -43,7 +43,22 @@ export default function Skills() {
                     </div>
                 </div>
                 <div className="grid gap-8 mt-12 md:grid-cols-2 lg:grid-cols-3">
-                    {skillCategories.map((category) => (
+                    {skillCategories.slice(0, 3).map((category) => (
+                        <Card key={category.title} className="bg-background/50 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/50 hover:bg-primary/10">
+                            <CardHeader className="items-center">
+                                {category.icon}
+                                <CardTitle>{category.title}</CardTitle>
+                            </CardHeader>
+                            <CardContent className="flex flex-wrap justify-center gap-2">
+                                {category.skills.map((skill) => (
+                                    <Badge key={skill} variant="secondary" className="text-sm">{skill}</Badge>
+                                ))}
+                            </CardContent>
+                        </Card>
+                    ))}
+                </div>
+                <div className="grid gap-8 mt-8 md:grid-cols-2 lg:grid-cols-2 lg:max-w-[66%] lg:mx-auto">
+                     {skillCategories.slice(3).map((category) => (
                         <Card key={category.title} className="bg-background/50 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/50 hover:bg-primary/10">
                             <CardHeader className="items-center">
                                 {category.icon}
