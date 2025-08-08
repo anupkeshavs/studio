@@ -1,6 +1,6 @@
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Code, BrainCircuit, Database, GitBranch, Cloud } from 'lucide-react';
+import { Code, BrainCircuit, Database, GitBranch } from 'lucide-react';
 
 const skillCategories = [
     {
@@ -28,11 +28,6 @@ const skillCategories = [
         icon: <GitBranch className="h-8 w-8 mb-4 text-primary" />,
         skills: ["Git", "Docker", "Kubernetes", "Jenkins", "CI/CD"],
     },
-    {
-        title: "Cloud Platforms",
-        icon: <Cloud className="h-8 w-8 mb-4 text-primary" />,
-        skills: ["AWS", "Google Cloud", "Azure", "Vercel"],
-    }
 ]
 
 export default function Skills() {
