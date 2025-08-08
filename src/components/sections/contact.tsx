@@ -108,7 +108,7 @@ export default function Contact() {
               </CardContent>
               <div className="relative hidden md:block">
                  <Image
-                    src="/user-image-1.jpeg"
+                    src="https://placehold.co/600x800.png"
                     alt="Contact photo"
                     fill
                     className="object-cover rounded-r-lg"
