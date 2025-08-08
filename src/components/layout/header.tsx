@@ -62,7 +62,7 @@ export default function Header() {
         </nav>
         
         <div className="flex flex-1 items-center justify-end gap-4">
-          <div className="hidden md:flex items-center gap-1 border border-border rounded-lg p-1">
+          <div className="hidden md:flex items-center gap-1 border border-border rounded-lg p-1 bg-secondary/50">
             {socialLinks.map((link) => (
               <Button key={link.label} variant="ghost" size="icon" className="h-8 w-8 group" asChild>
                 <Link href={link.href} target={link.label !== 'Email' ? '_blank' : undefined} rel={link.label !== 'Email' ? 'noopener noreferrer' : undefined}>
