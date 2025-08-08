@@ -24,7 +24,7 @@ const skillCategories = [
         skills: ["MongoDB", "PostgreSQL", "MySQL", "Firebase"],
     },
     {
-        title: "DevOps & Tools",
+        title: "Tools",
         icon: <GitBranch className="h-8 w-8 mb-4 text-primary" />,
         skills: ["Git", "VS Code", "Jupyter Notebooks", "Anaconda"],
     },
