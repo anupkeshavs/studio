@@ -6,7 +6,7 @@ const skillCategories = [
     {
         title: "Programming Languages",
         icon: <Code className="h-8 w-8 mb-4 text-primary" />,
-        skills: ["Python", "JavaScript", "TypeScript", "Java", "C++"],
+        skills: ["Python", "JavaScript", "C++", "C", "HTML", "CSS", "SQL"],
     },
     {
         title: "AI & Machine Learning",
