@@ -15,7 +15,7 @@ export default function Introduction() {
               CS Undergrad | AI/ML Specialist | Real-World Problem Solver
             </p>
             <p className="max-w-[700px] text-muted-foreground md:text-lg font-display">
-              Final-year B.Tech student at SRM University, passionate about applying AI and ML to solve real-world challenges. Proven experience in research, hackathons, and impactful projects.
+              Final-year B.Tech Computer Science and Engineering student at SRM University, specializing in AI and ML. Passionate about crafting intelligent, scalable solutions through code and innovation. Experienced in machine learning, full-stack development, and real-world problem solving.
             </p>
           </div>
           <div className="flex flex-col gap-4 min-[400px]:flex-row">
