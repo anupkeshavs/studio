@@ -21,7 +21,7 @@ const skillCategories = [
     {
         title: "Databases",
         icon: <Database className="h-8 w-8 mb-4 text-primary" />,
-        skills: ["MongoDB", "PostgreSQL", "MySQL", "Firebase"],
+        skills: ["MongoDB", "MySQL", "Firebase"],
     },
     {
         title: "Tools",
