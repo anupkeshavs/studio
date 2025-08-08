@@ -26,7 +26,7 @@ const skillCategories = [
     {
         title: "DevOps & Tools",
         icon: <GitBranch className="h-8 w-8 mb-4 text-primary" />,
-        skills: ["Git", "Docker", "Kubernetes", "Jenkins", "CI/CD"],
+        skills: ["Git", "VS Code", "Jupyter Notebooks", "Anaconda"],
     },
 ]
 
