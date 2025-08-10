@@ -7,6 +7,7 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Moon, Sun, Github, Linkedin, Mail } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu';
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 
 const navLinks = [
   { href: '#about', label: 'About' },
@@ -62,16 +63,25 @@ export default function Header() {
         </nav>
         
         <div className="flex flex-1 items-center justify-end gap-4">
-          <div className="hidden md:flex items-center gap-1 border border-border rounded-lg p-1 bg-secondary/50">
-            {socialLinks.map((link) => (
-              <Button key={link.label} variant="ghost" size="icon" className="h-8 w-8 group" asChild>
-                <Link href={link.href} target={link.label !== 'Email' ? '_blank' : undefined} rel={link.label !== 'Email' ? 'noopener noreferrer' : undefined}>
-                  <span className="group-hover:text-primary transition-colors">{link.icon}</span>
-                  <span className="sr-only">{link.label}</span>
-                </Link>
-              </Button>
-            ))}
-          </div>
+          <TooltipProvider>
+            <div className="hidden md:flex items-center gap-1 border border-border rounded-lg p-1 bg-secondary/50">
+              {socialLinks.map((link) => (
+                <Tooltip key={link.label}>
+                  <TooltipTrigger asChild>
+                    <Button variant="ghost" size="icon" className="h-8 w-8 group" asChild>
+                      <Link href={link.href} target={link.label !== 'Email' ? '_blank' : undefined} rel={link.label !== 'Email' ? 'noopener noreferrer' : undefined}>
+                        <span className="group-hover:text-primary transition-colors">{link.icon}</span>
+                        <span className="sr-only">{link.label}</span>
+                      </Link>
+                    </Button>
+                  </TooltipTrigger>
+                  <TooltipContent>
+                    <p>{link.label}</p>
+                  </TooltipContent>
+                </Tooltip>
+              ))}
+            </div>
+          </TooltipProvider>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button variant="ghost" size="icon" className="group">
