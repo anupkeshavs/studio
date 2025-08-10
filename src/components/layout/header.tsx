@@ -75,7 +75,7 @@ export default function Header() {
                       </Link>
                     </Button>
                   </TooltipTrigger>
-                  <TooltipContent>
+                  <TooltipContent sideOffset={8}>
                     <p>{link.label}</p>
                   </TooltipContent>
                 </Tooltip>
