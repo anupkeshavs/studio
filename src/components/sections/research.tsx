@@ -8,7 +8,7 @@ const researchPapers = [
   {
     title: 'DeepFake detection using Convolutional Neural Network',
     journal: 'Presented at SRM Institute of Science and Technology, 2024',
-    description: 'We propose a new GAN architecture that improves training stability and generates higher fidelity images compared to existing models.',
+    description: 'Presented a hybrid deepfake detection framework combining CNNs, GANs, RNNs with LSTMs, and multimodal learning to enhance accuracy, stability, and adaptability against evolving manipulation techniques.',
     tags: ['GANs', 'Image Generation', 'Computer Vision', 'Generative Models'],
     paperLink: '#',
   },
