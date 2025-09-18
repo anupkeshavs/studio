@@ -21,7 +21,7 @@ const navLinks = [
 
 const socialLinks = [
   {
-    href: '#',
+    href: 'https://github.com/anupkeshavs',
     icon: <Github className="h-5 w-5" />,
     label: 'GitHub',
   },

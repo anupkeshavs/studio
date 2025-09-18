@@ -108,9 +108,9 @@ export default function Contact() {
               </CardContent>
               <div className="relative hidden md:block">
                  <Image
-                    src="/contact-image.jpg"
+                    src="/contact_image.jpg"
                     alt="Contact photo"
-                    fill
+                    fill  
                     className="object-cover rounded-r-lg"
                   />
               </div>
