@@ -11,7 +11,7 @@ const skillCategories = [
     {
         title: "AI & Machine Learning",
         icon: <BrainCircuit className="h-8 w-8 mb-4 text-primary" />,
-        skills: ["TensorFlow", "PyTorch", "Scikit-learn", "OpenCV", "NLP", "Multimodal Learning", "RNN with LSTM Units", "CNNs"],
+        skills: ["TensorFlow", "PyTorch", "Scikit-learn", "OpenCV", "NLP"],
     },
     {
         title: "Web Development",
