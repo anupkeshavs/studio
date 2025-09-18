@@ -14,9 +14,9 @@ const researchPapers = [
   },
   {
     title: 'Student Expense Tracker using Power BI',
-    journal: 'Published in IEEE Transactions on Pattern Analysis and Machine Intelligence, 2023',
-    description: 'This work explores a self-supervised pre-training strategy to improve the performance of object detection models in low-data regimes.',
-    tags: ['Self-Supervised Learning', 'Object Detection', 'Few-Shot Learning', 'Computer Vision'],
+    journal: 'Presented at SRM Institute of Science and Technology, 2024',
+    description: 'Developed a Student Expense Tracker that leverages Python-based analytics and Power BI dashboards to forecast spending, provide budget alerts, and promote financial awareness among students.',
+    tags: ['Python', 'Numpy', 'Pandas', 'Microsoft Power BI', 'BeautifulSoup', 'Matplotlib'],
     paperLink: '#',
   },
 ];
