@@ -12,6 +12,13 @@ const researchPapers = [
     tags: ['GANs', 'Image Generation', 'Computer Vision', 'Generative Models'],
     paperLink: '#',
   },
+  {
+    title: 'Self-Supervised Learning for Few-Shot Object Detection',
+    journal: 'Published in IEEE Transactions on Pattern Analysis and Machine Intelligence, 2023',
+    description: 'This work explores a self-supervised pre-training strategy to improve the performance of object detection models in low-data regimes.',
+    tags: ['Self-Supervised Learning', 'Object Detection', 'Few-Shot Learning', 'Computer Vision'],
+    paperLink: '#',
+  },
 ];
 
 export default function Research() {
@@ -26,7 +33,7 @@ export default function Research() {
             </p>
           </div>
         </div>
-        <div className="grid gap-8 mt-12 md:grid-cols-1 lg:max-w-3xl lg:mx-auto">
+        <div className="grid gap-8 mt-12 md:grid-cols-1 lg:grid-cols-2 lg:max-w-6xl lg:mx-auto">
           {researchPapers.map((paper, index) => (
             <Card key={index} className="flex flex-col">
               <CardHeader>
