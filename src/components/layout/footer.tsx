@@ -40,7 +40,7 @@ export default function Footer() {
             <Tooltip>
               <TooltipTrigger asChild>
                 <Button variant="ghost" size="icon" asChild>
-                  <Link href="mailto:example@example.com">
+                  <Link href="mailto:anupkeshavs@gmail.com">
                     <Mail className="h-5 w-5" />
                     <span className="sr-only">Email</span>
                   </Link>

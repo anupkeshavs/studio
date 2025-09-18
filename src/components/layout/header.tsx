@@ -31,7 +31,7 @@ const socialLinks = [
     label: 'LinkedIn',
   },
   {
-    href: 'mailto:example@example.com',
+    href: 'mailto:anupkeshavs@gmail.com',
     icon: <Mail className="h-5 w-5" />,
     label: 'Email',
   },
