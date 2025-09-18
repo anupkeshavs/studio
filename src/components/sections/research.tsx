@@ -6,13 +6,6 @@ import { FileText, Link as LinkIcon } from 'lucide-react';
 
 const researchPapers = [
   {
-    title: 'Self-Supervised Learning for Anomaly Detection in Time-Series Data',
-    journal: 'Published in IEEE Transactions on Knowledge and Data Engineering, 2023',
-    description: 'This paper introduces a novel self-supervised framework for detecting anomalies in high-dimensional time-series data, outperforming state-of-the-art methods.',
-    tags: ['Self-Supervised Learning', 'Anomaly Detection', 'Time-Series', 'Deep Learning'],
-    paperLink: '#',
-  },
-  {
     title: 'Generative Adversarial Networks for Realistic Image Synthesis',
     journal: 'Presented at Conference on Neural Information Processing Systems (NeurIPS), 2022',
     description: 'We propose a new GAN architecture that improves training stability and generates higher fidelity images compared to existing models.',
@@ -33,7 +26,7 @@ export default function Research() {
             </p>
           </div>
         </div>
-        <div className="grid gap-8 mt-12 md:grid-cols-1 lg:grid-cols-2">
+        <div className="grid gap-8 mt-12 md:grid-cols-1 lg:max-w-3xl lg:mx-auto">
           {researchPapers.map((paper, index) => (
             <Card key={index} className="flex flex-col">
               <CardHeader>

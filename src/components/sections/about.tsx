@@ -19,7 +19,7 @@ export default function About() {
           </div>
           <div className="flex items-center justify-center">
             <Image
-              src="/about-me-image.jpg"
+              src="/Blazer-Photo.png"
               alt="Anup Keshav S"
               width={500}
               height={500}
