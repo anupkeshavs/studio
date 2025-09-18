@@ -6,8 +6,8 @@ import { FileText, Link as LinkIcon } from 'lucide-react';
 
 const researchPapers = [
   {
-    title: 'Generative Adversarial Networks for Realistic Image Synthesis',
-    journal: 'Presented at Conference on Neural Information Processing Systems (NeurIPS), 2022',
+    title: 'Deep fake detection using Convolutional Neural Network',
+    journal: 'Presented at SRM Institute of Science and Technology, 2024',
     description: 'We propose a new GAN architecture that improves training stability and generates higher fidelity images compared to existing models.',
     tags: ['GANs', 'Image Generation', 'Computer Vision', 'Generative Models'],
     paperLink: '#',
