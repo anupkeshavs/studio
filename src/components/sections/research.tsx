@@ -13,7 +13,7 @@ const researchPapers = [
     paperLink: 'https://drive.google.com/file/d/14Ds0bkgR_jwc2uaWxjsV5i5MlFNAxmyA/view?usp=sharing',
   },
   {
-    title: 'Self-Supervised Learning for Few-Shot Object Detection',
+    title: 'Student Expense Tracker using Power BI',
     journal: 'Published in IEEE Transactions on Pattern Analysis and Machine Intelligence, 2023',
     description: 'This work explores a self-supervised pre-training strategy to improve the performance of object detection models in low-data regimes.',
     tags: ['Self-Supervised Learning', 'Object Detection', 'Few-Shot Learning', 'Computer Vision'],
