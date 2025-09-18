@@ -6,7 +6,7 @@ import { FileText, Link as LinkIcon } from 'lucide-react';
 
 const researchPapers = [
   {
-    title: 'DeepFake detection using Convolutional Neural Network',
+    title: 'DeepFake detection using Convolutional Neural Networks',
     journal: 'Presented at SRM Institute of Science and Technology, 2024',
     description: 'Presented a hybrid deepfake detection framework combining CNNs, GANs, RNNs with LSTMs, and multimodal learning to enhance accuracy, stability, and adaptability against evolving manipulation techniques.',
     tags: ['GANs', 'Image Generation', 'Computer Vision', 'Generative Models', 'Multimodal Learning', 'RNN with LSTM Units', 'CNNs'],
