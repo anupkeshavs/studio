@@ -26,7 +26,7 @@ const socialLinks = [
     label: 'GitHub',
   },
   {
-    href: '#',
+    href: 'https://www.linkedin.com/in/anupkeshavs/',
     icon: <Linkedin className="h-5 w-5" />,
     label: 'LinkedIn',
   },

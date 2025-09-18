@@ -27,7 +27,7 @@ export default function Footer() {
             <Tooltip>
               <TooltipTrigger asChild>
                 <Button variant="ghost" size="icon" asChild>
-                  <Link href="#" target="_blank" rel="noopener noreferrer">
+                  <Link href="https://www.linkedin.com/in/anupkeshavs/" target="_blank" rel="noopener noreferrer">
                     <Linkedin className="h-5 w-5" />
                     <span className="sr-only">LinkedIn</span>
                   </Link>
