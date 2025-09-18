@@ -17,7 +17,7 @@ const researchPapers = [
     journal: 'Presented at SRM Institute of Science and Technology, 2024',
     description: 'Developed a Student Expense Tracker that leverages Python-based analytics and Power BI dashboards to forecast spending, provide budget alerts, and promote financial awareness among students.',
     tags: ['Python', 'Numpy', 'Pandas', 'Microsoft Power BI', 'BeautifulSoup', 'Matplotlib'],
-    paperLink: '#',
+    paperLink: 'https://drive.google.com/file/d/1B1-4HgakDD-nRfLm8O7pKzgxdXBE9Jt4/view?usp=sharing',
   },
 ];
 
