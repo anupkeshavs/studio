@@ -10,7 +10,7 @@ const researchPapers = [
     journal: 'Presented at SRM Institute of Science and Technology, 2024',
     description: 'Presented a hybrid deepfake detection framework combining CNNs, GANs, RNNs with LSTMs, and multimodal learning to enhance accuracy, stability, and adaptability against evolving manipulation techniques.',
     tags: ['GANs', 'Image Generation', 'Computer Vision', 'Generative Models', 'Multimodal Learning', 'RNN with LSTM Units', 'CNNs'],
-    paperLink: '#',
+    paperLink: 'https://drive.google.com/file/d/14Ds0bkgR_jwc2uaWxjsV5i5MlFNAxmyA/view?usp=sharing',
   },
   {
     title: 'Self-Supervised Learning for Few-Shot Object Detection',
