@@ -9,10 +9,10 @@ const projects = [
   {
     title: 'Customer Churn Prediction & Analysis',
     description: 'Built a machine learning model to predict customer churn using behavioral and transactional data, helping businesses identify at-risk customers. The project includes data preprocessing, feature engineering, and visualization of churn insights for actionable decision-making.',
-    image: 'https://picsum.photos/seed/churn/600/400',
+    image: '/customer_churn.png',
     stack: ['Python', 'Scikit-learn', 'Logistic Regression', 'Random Forest', 'XGBoost'],
-    codeLink: '#',
-    demoLink: '#',
+    codeLink: 'https://github.com/anupkeshavs/Customer-Churn-Analysis-Prediction-',
+    demoLink: 'https://github.com/anupkeshavs/Customer-Churn-Analysis-Prediction-',
     aiHint: 'customer churn',
   },
   {
