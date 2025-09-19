@@ -7,13 +7,13 @@ import Image from 'next/image';
 
 const projects = [
   {
-    title: 'E-Commerce Platform',
-    description: 'A full-featured e-commerce website with a modern UI, product management, shopping cart, and secure checkout process.',
-    image: 'https://placehold.co/600x400.png',
-    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Stripe'],
+    title: 'Customer Churn Prediction & Analysis',
+    description: 'Built a machine learning model to predict customer churn using behavioral and transactional data, helping businesses identify at-risk customers. The project includes data preprocessing, feature engineering, and visualization of churn insights for actionable decision-making.',
+    image: 'https://picsum.photos/seed/churn/600/400',
+    stack: ['Python', 'Scikit-learn', 'Logistic Regression', 'Random Forest', 'XGBoost'],
     codeLink: '#',
     demoLink: '#',
-    aiHint: 'e-commerce website',
+    aiHint: 'customer churn',
   },
   {
     title: 'Task Management App',
