@@ -19,7 +19,7 @@ const projects = [
     title: 'Exploratory Data Analysis (EDA) on Autism Prediction',
     description: 'Performed exploratory data analysis to uncover patterns in autism-related datasets, followed by model selection and hyperparameter tuning to build predictive models. The project highlights feature engineering, visualization, and evaluation of different machine learning techniques for accurate autism prediction.',
     image: '/autism_prediction.png',
-    stack: ['Python', 'Scikit-learn', 'Random Forest', 'XGBoost', 'Matplotlib', 'Seaborn'],
+    stack: ['Python', 'Scikit-learn', 'Random Forest', 'XGBoost', 'Matplotlib', 'Seaborn', 'Decision Tree'],
     codeLink: '#',
     demoLink: '#',
     aiHint: 'autism prediction analysis',
