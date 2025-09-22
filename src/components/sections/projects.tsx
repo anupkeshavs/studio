@@ -16,13 +16,13 @@ const projects = [
     aiHint: 'customer churn',
   },
   {
-    title: 'Task Management App',
-    description: 'A collaborative task management application that helps teams stay organized and productive with features like boards, lists, and cards.',
+    title: 'Exploratory Data Analysis (EDA) on Autism Prediction',
+    description: 'Performed exploratory data analysis to uncover patterns in autism-related datasets, followed by model selection and hyperparameter tuning to build predictive models. The project highlights feature engineering, visualization, and evaluation of different machine learning techniques for accurate autism prediction.',
     image: 'https://placehold.co/600x400.png',
-    stack: ['React', 'Firebase', 'Redux', 'Material-UI'],
+    stack: ['Python', 'Scikit-learn', 'Random Forest', 'XGBoost', 'Matplotlib', 'Seaborn'],
     codeLink: '#',
     demoLink: '#',
-    aiHint: 'task management',
+    aiHint: 'autism prediction analysis',
   },
   {
     title: 'Personal Blog Engine',
