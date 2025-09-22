@@ -27,7 +27,7 @@ const projects = [
   {
     title: 'City Collaboration - Ministry of Urban Affairs',
     description: 'Built a full-stack web application to help city departments share information and work together more effectively. The platform supports real-time data sharing with a secure backend and a responsive React.js interface.',
-    image: 'https://picsum.photos/seed/collaboration/600/400',
+    image: '/city.png',
     stack: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'RESTful APIs', 'JavaScript'],
     codeLink: '#',
     demoLink: '#',
