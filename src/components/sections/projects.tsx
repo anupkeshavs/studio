@@ -18,7 +18,7 @@ const projects = [
   {
     title: 'Exploratory Data Analysis (EDA) on Autism Prediction',
     description: 'Performed exploratory data analysis to uncover patterns in autism-related datasets, followed by model selection and hyperparameter tuning to build predictive models. The project highlights feature engineering, visualization, and evaluation of different machine learning techniques for accurate autism prediction.',
-    image: '/autism_prediction.png',
+    image: '/eda.png',
     stack: ['Python', 'Scikit-learn', 'Random Forest', 'XGBoost', 'Matplotlib', 'Seaborn', 'Decision Tree'],
     codeLink: '#',
     demoLink: '#',
@@ -51,14 +51,16 @@ export default function Projects() {
           {projects.map((project, index) => (
             <Card key={index} className="flex flex-col transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/50 hover:bg-primary/10">
               <CardHeader>
-                <Image
-                  src={project.image}
-                  alt={project.title}
-                  width={600}
-                  height={400}
-                  className="rounded-t-lg object-cover"
-                  data-ai-hint={project.aiHint}
-                />
+                <div className="aspect-[3/2] w-full overflow-hidden rounded-t-lg">
+                  <Image
+                    src={project.image}
+                    alt={project.title}
+                    width={600}
+                    height={400}
+                    className="w-full h-full object-cover"
+                    data-ai-hint={project.aiHint}
+                  />
+                </div>
                 <CardTitle className="mt-4">{project.title}</CardTitle>
                 <CardDescription>{project.description}</CardDescription>
               </CardHeader>
