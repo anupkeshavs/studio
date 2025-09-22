@@ -61,7 +61,7 @@ export default function Projects() {
                     data-ai-hint={project.aiHint}
                   />
                 </div>
-                <CardTitle className="mt-4">{project.title}</CardTitle>
+                <CardTitle className="mt-6">{project.title}</CardTitle>
                 <CardDescription>{project.description}</CardDescription>
               </CardHeader>
               <CardContent className="flex-grow">
