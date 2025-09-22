@@ -25,13 +25,13 @@ const projects = [
     aiHint: 'autism prediction analysis',
   },
   {
-    title: 'Personal Blog Engine',
-    description: 'A lightweight and fast blog engine built with a static site generator, featuring markdown support and a customizable theme.',
-    image: 'https://placehold.co/600x400.png',
-    stack: ['Gatsby', 'GraphQL', 'Netlify CMS', 'Styled Components'],
+    title: 'City Collaboration - Ministry of Urban Affairs',
+    description: 'Built a full-stack web application to help city departments share information and work together more effectively. The platform supports real-time data sharing with a secure backend and a responsive React.js interface.',
+    image: 'https://picsum.photos/seed/collaboration/600/400',
+    stack: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'RESTful APIs', 'JavaScript'],
     codeLink: '#',
     demoLink: '#',
-    aiHint: 'personal blog',
+    aiHint: 'city collaboration',
   },
 ];
 
