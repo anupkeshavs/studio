@@ -1,8 +1,8 @@
-import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { Github, ExternalLink } from 'lucide-react';
+import { Github } from 'lucide-react';
 import Image from 'next/image';
 
 const projects = [
@@ -37,7 +37,7 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
+    <section id="projects" className="w-full py-12 md:py-24 lg:py-32 bg-secondary/70">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
@@ -49,40 +49,34 @@ export default function Projects() {
         </div>
         <div className="grid gap-8 mt-12 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, index) => (
-            <Card key={index} className="flex flex-col transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/50 hover:bg-primary/10">
-              <CardHeader>
-                <div className="aspect-[3/2] w-full overflow-hidden rounded-t-lg">
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    width={600}
-                    height={400}
-                    className="w-full h-full object-cover"
-                    data-ai-hint={project.aiHint}
-                  />
+            <Card key={index} className="flex flex-col bg-background/60 dark:bg-card/80 border-border/60 shadow-lg rounded-xl overflow-hidden group transition-all duration-300 hover:border-primary/60 hover:shadow-2xl hover:shadow-primary/20 hover:-translate-y-2">
+              <div className="relative aspect-[16/9] w-full overflow-hidden">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                  data-ai-hint={project.aiHint}
+                />
+              </div>
+              <CardContent className="p-6 flex flex-col flex-grow">
+                <div className="flex-grow">
+                  <h3 className="text-xl font-bold font-headline mb-2">{project.title}</h3>
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    {project.stack.map((tech) => (
+                      <Badge key={tech} variant="secondary" className="bg-primary/10 text-primary/90 border border-primary/20 text-xs font-medium">{tech}</Badge>
+                    ))}
+                  </div>
+                  <p className="text-muted-foreground text-sm mb-6">{project.description}</p>
                 </div>
-                <CardTitle className="mt-6">{project.title}</CardTitle>
-                <CardDescription>{project.description}</CardDescription>
-              </CardHeader>
-              <CardContent className="flex-grow">
-                <div className="flex flex-wrap gap-2">
-                  {project.stack.map((tech) => (
-                    <Badge key={tech} variant="secondary">{tech}</Badge>
-                  ))}
+                <div className="mt-auto">
+                    <Button asChild className="w-full bg-cyan-400/20 text-cyan-300 border border-cyan-400/30 hover:bg-cyan-400/30 hover:border-cyan-400/40">
+                      <Link href={project.codeLink} target="_blank">
+                        <Github className="mr-2 h-4 w-4" /> View Project on GitHub
+                      </Link>
+                    </Button>
                 </div>
               </CardContent>
-              <CardFooter className="flex justify-start gap-4">
-                <Button asChild variant="outline">
-                  <Link href={project.codeLink} target="_blank">
-                    <Github className="mr-2 h-4 w-4" /> View Code
-                  </Link>
-                </Button>
-                <Button asChild>
-                  <Link href={project.demoLink} target="_blank">
-                    <ExternalLink className="mr-2 h-4 w-4" /> Live Demo
-                  </Link>
-                </Button>
-              </CardFooter>
             </Card>
           ))}
         </div>
