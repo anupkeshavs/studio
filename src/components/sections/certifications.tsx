@@ -42,7 +42,7 @@ export default function Certifications() {
         </div>
         <div className="grid gap-8 mt-12 md:grid-cols-2 lg:grid-cols-3">
           {certifications.map((cert, index) => (
-            <Card key={index} className="flex flex-col items-center text-center p-6">
+            <Card key={index} className="flex flex-col items-center text-center p-6 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/50 hover:bg-primary/10">
                <Image
                   src={cert.image}
                   alt={cert.title}
