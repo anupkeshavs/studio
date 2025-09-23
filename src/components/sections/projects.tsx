@@ -49,7 +49,7 @@ export default function Projects() {
         </div>
         <div className="grid gap-8 mt-12 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, index) => (
-            <Card key={index} className="flex flex-col bg-background/60 dark:bg-card/80 border-border/60 shadow-lg rounded-xl overflow-hidden group transition-all duration-300 hover:border-primary/60 hover:shadow-2xl hover:shadow-primary/20 hover:-translate-y-2">
+            <Card key={index} className="flex flex-col bg-card/80 dark:bg-secondary/20 border-border/60 shadow-lg rounded-xl overflow-hidden group transition-all duration-300 hover:border-primary/60 hover:shadow-2xl hover:shadow-primary/20 hover:-translate-y-2">
               <div className="relative aspect-[16/9] w-full overflow-hidden">
                 <Image
                   src={project.image}
