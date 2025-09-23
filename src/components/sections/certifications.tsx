@@ -6,8 +6,8 @@ import Image from 'next/image';
 
 const certifications = [
   {
-    title: 'TensorFlow Developer Certificate',
-    issuer: 'Google',
+    title: 'Machine Learning By Stanford AI',
+    issuer: 'Coursera',
     image: 'https://placehold.co/150x150.png',
     credentialLink: '#',
     aiHint: 'Google certificate',
