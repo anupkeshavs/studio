@@ -20,11 +20,11 @@ const certifications = [
     aiHint: 'Coursera certificate',
   },
   {
-    title: 'Deep Learning Specialization',
-    issuer: 'DeepLearning.AI',
+    title: 'Natural Language Processing and Text-Mining',
+    issuer: 'Simplilearn',
     image: 'https://placehold.co/150x150.png',
     credentialLink: '#',
-    aiHint: 'DeepLearning.AI certificate',
+    aiHint: 'NLP certificate',
   },
 ];
 
