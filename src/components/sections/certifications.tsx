@@ -13,8 +13,8 @@ const certifications = [
     aiHint: 'Google certificate',
   },
   {
-    title: 'Machine Learning by Stanford University',
-    issuer: 'Coursera',
+    title: 'Basics Of Computer Networks',
+    issuer: 'Great Learning',
     image: 'https://placehold.co/150x150.png',
     credentialLink: '#',
     aiHint: 'Coursera certificate',
