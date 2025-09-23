@@ -51,7 +51,7 @@ export default function Certifications() {
                   className="rounded-full mb-4"
                   data-ai-hint={cert.aiHint}
                 />
-              <CardHeader className="p-0">
+              <CardHeader className="p-0 flex-grow">
                 <CardTitle>{cert.title}</CardTitle>
                 <CardDescription>{cert.issuer}</CardDescription>
               </CardHeader>
