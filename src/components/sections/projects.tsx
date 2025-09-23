@@ -49,7 +49,7 @@ export default function Projects() {
         </div>
         <div className="grid gap-8 mt-12 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project, index) => (
-            <Card key={index} className="flex flex-col bg-card/80 dark:bg-secondary/20 border-border/60 shadow-lg rounded-xl overflow-hidden group transition-all duration-300 hover:border-primary/60 hover:shadow-2xl hover:shadow-primary/20 hover:-translate-y-2">
+            <Card key={index} className="flex flex-col bg-background/50 border-border/60 shadow-lg rounded-xl overflow-hidden group transition-all duration-300 hover:border-primary/60 hover:shadow-2xl hover:shadow-primary/20 hover:-translate-y-2">
               <div className="relative aspect-[16/9] w-full overflow-hidden">
                 <Image
                   src={project.image}
@@ -61,7 +61,7 @@ export default function Projects() {
               </div>
               <CardContent className="p-6 flex flex-col flex-grow">
                 <div className="flex-grow">
-                  <h3 className="text-xl font-bold font-headline mb-4">{project.title}</h3>
+                  <h3 className="text-xl font-bold font-headline mb-4 mt-4">{project.title}</h3>
                   <div className="flex flex-wrap gap-2 mb-4">
                     {project.stack.map((tech) => (
                       <Badge key={tech} variant="secondary" className="bg-primary/10 text-primary/90 border border-primary/20 text-xs font-medium">{tech}</Badge>
