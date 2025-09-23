@@ -29,7 +29,7 @@ const projects = [
     description: 'Built a full-stack web application to help city departments share information and work together more effectively. The platform supports real-time data sharing with a secure backend and a responsive React.js interface.',
     image: '/city.png',
     stack: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'RESTful APIs', 'JavaScript'],
-    codeLink: '',
+    codeLink: 'https://github.com/anupkeshavs?tab=repositories',
     demoLink: '',
     aiHint: 'city collaboration',
   },
@@ -61,7 +61,7 @@ export default function Projects() {
               </div>
               <CardContent className="p-6 flex flex-col flex-grow">
                 <div className="flex-grow">
-                  <h3 className="text-xl font-bold font-headline mb-2">{project.title}</h3>
+                  <h3 className="text-xl font-bold font-headline mb-4">{project.title}</h3>
                   <div className="flex flex-wrap gap-2 mb-4">
                     {project.stack.map((tech) => (
                       <Badge key={tech} variant="secondary" className="bg-primary/10 text-primary/90 border border-primary/20 text-xs font-medium">{tech}</Badge>
