@@ -35,7 +35,7 @@ export default function Research() {
         </div>
         <div className="grid gap-8 mt-12 md:grid-cols-1 lg:grid-cols-2 lg:max-w-6xl lg:mx-auto">
           {researchPapers.map((paper, index) => (
-            <Card key={index} className="flex flex-col">
+            <Card key={index} className="flex flex-col bg-secondary/50 border-border/60 shadow-lg rounded-xl overflow-hidden group transition-all duration-300 hover:border-primary/60 hover:shadow-2xl hover:shadow-primary/20 hover:-translate-y-2">
               <CardHeader>
                 <CardTitle>{paper.title}</CardTitle>
                 <CardDescription>{paper.journal}</CardDescription>
@@ -44,7 +44,7 @@ export default function Research() {
                 <p className="text-muted-foreground mb-4">{paper.description}</p>
                 <div className="flex flex-wrap gap-2">
                   {paper.tags.map((tag) => (
-                    <Badge key={tag} variant="outline">{tag}</Badge>
+                    <Badge key={tag} variant="outline" className="bg-primary/10 text-primary/90 border border-primary/20 text-xs font-medium">{tag}</Badge>
                   ))}
                 </div>
               </CardContent>
