@@ -56,23 +56,6 @@ export default function Experience() {
                 </AccordionContent>
               </AccordionItem>
             </Card>
-            <Card className="bg-secondary/50">
-               <AccordionItem value="item-3" className="border-b-0">
-                <AccordionTrigger className="text-xl font-headline p-6 hover:no-underline">Hackathons</AccordionTrigger>
-                <AccordionContent>
-                   <div className="grid gap-4 px-6 pb-6">
-                    <div>
-                      <h3 className="font-semibold">Winner - HackAI 2023</h3>
-                      <p className="text-sm text-muted-foreground">Developed an AI-powered solution for early-stage crop disease detection.</p>
-                    </div>
-                     <div>
-                      <h3 className="font-semibold">Finalist - CodeFest 2022</h3>
-                      <p className="text-sm text-muted-foreground">Built a real-time sign language translation app using computer vision.</p>
-                    </div>
-                  </div>
-                </AccordionContent>
-              </AccordionItem>
-            </Card>
           </Accordion>
           <div className="text-center mt-8">
             <Button asChild size="lg">
