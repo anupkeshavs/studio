@@ -13,10 +13,10 @@ const educationHistory = [
     icon: <GraduationCap className="h-5 w-5 text-primary-foreground" />
   },
   {
-    institution: 'Modern School, Chennai',
-    degree: 'Higher Secondary (CBSE)',
-    years: '2021',
-    description: 'Achieved 95% in Higher Secondary Certificate examinations, laying a strong foundation in science and mathematics.',
+    institution: 'The Schram Academy, Chennai',
+    degree: 'Senior Secondary (CBSE)',
+    years: '2021 - 2022',
+    description: 'Focused on Physics, Chemistry, Mathematics, and Computer Science, building a strong foundation in analytical and technical skills.',
     icon: <School className="h-5 w-5 text-primary-foreground" />
   }
 ];
@@ -40,15 +40,15 @@ export default function Experience() {
               <AccordionItem value="item-1" className="border-b-0">
                 <AccordionTrigger className="text-xl font-headline font-bold p-6 hover:no-underline">Education</AccordionTrigger>
                 <AccordionContent>
-                  <div className="px-6 pb-6">
+                  <div className="p-6">
                     <div className="relative pl-8">
-                      <div className="absolute left-[1px] top-0 h-full w-0.5 bg-primary/50"></div>
+                      <div className="absolute left-4 top-0 h-full w-0.5 bg-border -translate-x-1/2"></div>
                       {educationHistory.map((edu, index) => (
-                        <div key={index} className="mb-8 flex items-start gap-4">
-                           <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary -translate-x-[calc(50%_+_1px)] shrink-0">
+                         <div key={index} className="relative flex items-start gap-6 mb-10">
+                           <div className="absolute left-4 top-1 w-8 h-8 bg-primary rounded-full flex items-center justify-center -translate-x-1/2 ring-4 ring-background">
                             {edu.icon}
                           </div>
-                          <div className="flex-grow">
+                           <div className="pl-12 flex-grow">
                             <h3 className="font-bold text-lg">{edu.institution}</h3>
                             <p className="text-primary font-semibold">{edu.degree}</p>
                             <p className="text-sm text-muted-foreground mb-2">{edu.years}</p>
