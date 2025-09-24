@@ -45,7 +45,7 @@ export default function Experience() {
                       <div className="absolute left-0 top-0 h-full w-0.5 bg-primary/50"></div>
                       {educationHistory.map((edu, index) => (
                         <div key={index} className="mb-8 relative">
-                          <div className="absolute -left-4 top-1.5 flex h-8 w-8 items-center justify-center rounded-full bg-primary">
+                          <div className="absolute -left-4 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-primary">
                             {edu.icon}
                           </div>
                           <div className="pl-4">
