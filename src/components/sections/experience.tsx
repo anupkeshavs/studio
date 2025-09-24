@@ -45,7 +45,7 @@ export default function Experience() {
                       <div className="absolute left-[1px] top-0 h-full w-0.5 bg-primary/50"></div>
                       {educationHistory.map((edu, index) => (
                         <div key={index} className="mb-8 flex items-start gap-4">
-                          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary -translate-x-[calc(50%_+_1px)] shrink-0">
+                           <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary -translate-x-[calc(50%_+_1px)] shrink-0">
                             {edu.icon}
                           </div>
                           <div className="flex-grow">
@@ -86,7 +86,7 @@ export default function Experience() {
                   </div>
                 </AccordionContent>
               </AccordionItem>
-            </card>
+            </Card>
           </Accordion>
           <div className="text-center mt-8">
             <Button asChild size="lg">
