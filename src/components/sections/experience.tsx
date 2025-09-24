@@ -20,7 +20,7 @@ export default function Experience() {
           <Accordion type="single" collapsible className="w-full space-y-4">
             <Card className="bg-secondary/50">
               <AccordionItem value="item-1" className="border-b-0">
-                <AccordionTrigger className="text-xl font-headline p-6 hover:no-underline">Education</AccordionTrigger>
+                <AccordionTrigger className="text-xl font-headline font-bold p-6 hover:no-underline">Education</AccordionTrigger>
                 <AccordionContent>
                   <div className="grid gap-1 px-6 pb-6">
                     <h3 className="font-semibold">SRM University</h3>
@@ -32,7 +32,7 @@ export default function Experience() {
             </Card>
             <Card className="bg-secondary/50">
               <AccordionItem value="item-2" className="border-b-0">
-                <AccordionTrigger className="text-xl font-headline p-6 hover:no-underline">Work Experience</AccordionTrigger>
+                <AccordionTrigger className="text-xl font-headline font-bold p-6 hover:no-underline">Work Experience</AccordionTrigger>
                 <AccordionContent>
                   <div className="grid gap-4 px-6 pb-6">
                     <div>
