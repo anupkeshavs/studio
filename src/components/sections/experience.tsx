@@ -6,10 +6,10 @@ import Link from 'next/link';
 
 const educationHistory = [
   {
-    institution: 'SRM University, Chennai',
-    degree: 'B.Tech, CSE (AI/ML)',
-    years: '2021-2025',
-    description: 'CGPA: 9.81. Deeply engaged in AI/ML research and application, actively participating in hackathons and competitive programming.',
+    institution: 'SRM Institute of Science and Technology, Chennai',
+    degree: 'B.Tech CSE with specialization in AI/ML',
+    years: '2022 - 2026',
+    description: 'Exploring the field of AI/ML through research, projects, and hands-on practice, with a strong interest in building practical solutions.',
     icon: <GraduationCap className="h-5 w-5 text-primary-foreground" />
   },
   {
