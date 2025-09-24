@@ -9,7 +9,7 @@ const educationHistory = [
     institution: 'SRM Institute of Science and Technology, Chennai',
     degree: 'B.Tech CSE with specialization in AI/ML',
     years: '2022 - 2026',
-    description: 'Exploring the field of AI/ML through research, projects, and hands-on practice, with a strong interest in building practical solutions.',
+    description: 'CGPA : 9.45 - Exploring the field of AI/ML through research, projects, and hands-on practice, with a strong interest in building practical solutions.',
     icon: <GraduationCap className="h-5 w-5 text-primary-foreground" />
   },
   {
@@ -42,10 +42,10 @@ export default function Experience() {
                 <AccordionContent>
                   <div className="p-6">
                     <div className="relative pl-8">
-                      <div className="absolute left-4 top-0 h-full w-0.5 bg-border -translate-x-1/2"></div>
+                      <div className="absolute left-0 top-0 h-full w-0.5 bg-border translate-x-4"></div>
                       {educationHistory.map((edu, index) => (
-                         <div key={index} className="relative flex items-start gap-6 mb-10">
-                           <div className="absolute left-4 top-1 w-8 h-8 bg-primary rounded-full flex items-center justify-center -translate-x-1/2 ring-4 ring-background">
+                         <div key={index} className="relative flex items-start gap-4 mb-10">
+                           <div className="absolute left-0 top-1 w-8 h-8 bg-primary rounded-full flex items-center justify-center translate-x-0 ring-4 ring-background">
                             {edu.icon}
                           </div>
                            <div className="pl-12 flex-grow">
