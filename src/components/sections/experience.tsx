@@ -1,8 +1,26 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
-import { Download } from 'lucide-react';
+import { Download, GraduationCap, School } from 'lucide-react';
 import Link from 'next/link';
+
+const educationHistory = [
+  {
+    institution: 'SRM University, Chennai',
+    degree: 'B.Tech, CSE (AI/ML)',
+    years: '2021-2025',
+    description: 'CGPA: 9.81. Deeply engaged in AI/ML research and application, actively participating in hackathons and competitive programming.',
+    icon: <GraduationCap className="h-5 w-5 text-primary-foreground" />
+  },
+  {
+    institution: 'Modern School, Chennai',
+    degree: 'Higher Secondary (CBSE)',
+    years: '2021',
+    description: 'Achieved 95% in Higher Secondary Certificate examinations, laying a strong foundation in science and mathematics.',
+    icon: <School className="h-5 w-5 text-primary-foreground" />
+  }
+];
+
 
 export default function Experience() {
   return (
@@ -22,10 +40,23 @@ export default function Experience() {
               <AccordionItem value="item-1" className="border-b-0">
                 <AccordionTrigger className="text-xl font-headline font-bold p-6 hover:no-underline">Education</AccordionTrigger>
                 <AccordionContent>
-                  <div className="grid gap-1 px-6 pb-6">
-                    <h3 className="font-semibold">SRM University</h3>
-                    <p className="text-sm text-muted-foreground">Bachelor of Technology in Computer Science | 2020 - 2024</p>
-                    <p>Specialization in Artificial Intelligence and Machine Learning. Graduated with Distinction.</p>
+                  <div className="px-6 pb-6">
+                    <div className="relative pl-8">
+                      <div className="absolute left-0 top-0 h-full w-0.5 bg-primary/50"></div>
+                      {educationHistory.map((edu, index) => (
+                        <div key={index} className="mb-8 relative">
+                          <div className="absolute -left-4 top-1.5 flex h-8 w-8 items-center justify-center rounded-full bg-primary">
+                            {edu.icon}
+                          </div>
+                          <div className="pl-4">
+                            <h3 className="font-bold text-lg">{edu.institution}</h3>
+                            <p className="text-primary font-semibold">{edu.degree}</p>
+                            <p className="text-sm text-muted-foreground mb-2">{edu.years}</p>
+                            <p className="text-muted-foreground">{edu.description}</p>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 </AccordionContent>
               </AccordionItem>
