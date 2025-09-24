@@ -1,5 +1,6 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Button } from '@/components/ui/button';
+import { Card } from '@/components/ui/card';
 import { Download } from 'lucide-react';
 import Link from 'next/link';
 
@@ -16,56 +17,62 @@ export default function Experience() {
           </div>
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-8 py-12">
-          <Accordion type="single" collapsible className="w-full">
-            <AccordionItem value="item-1">
-              <AccordionTrigger className="text-xl font-headline">Education</AccordionTrigger>
-              <AccordionContent>
-                <div className="grid gap-1">
-                  <h3 className="font-semibold">SRM University</h3>
-                  <p className="text-sm text-muted-foreground">Bachelor of Technology in Computer Science | 2020 - 2024</p>
-                  <p>Specialization in Artificial Intelligence and Machine Learning. Graduated with Distinction.</p>
-                </div>
-              </AccordionContent>
-            </AccordionItem>
-            <AccordionItem value="item-2">
-              <AccordionTrigger className="text-xl font-headline">Work Experience</AccordionTrigger>
-              <AccordionContent>
-                <div className="grid gap-4">
-                  <div>
-                    <h3 className="font-semibold">AI Research Intern - Innovate AI</h3>
-                    <p className="text-sm text-muted-foreground">Summer 2023</p>
-                    <ul className="list-disc pl-5 mt-2 text-muted-foreground">
-                      <li>Worked on developing and implementing novel deep learning models for natural language understanding tasks.</li>
-                      <li>Contributed to a research paper on transfer learning that was accepted to a top-tier conference.</li>
-                      <li>Collaborated with senior researchers to design and conduct experiments.</li>
-                    </ul>
+          <Accordion type="single" collapsible className="w-full space-y-4">
+            <Card className="bg-secondary/50">
+              <AccordionItem value="item-1" className="border-b-0">
+                <AccordionTrigger className="text-xl font-headline p-6 hover:no-underline">Education</AccordionTrigger>
+                <AccordionContent>
+                  <div className="grid gap-1 px-6 pb-6">
+                    <h3 className="font-semibold">SRM University</h3>
+                    <p className="text-sm text-muted-foreground">Bachelor of Technology in Computer Science | 2020 - 2024</p>
+                    <p>Specialization in Artificial Intelligence and Machine Learning. Graduated with Distinction.</p>
                   </div>
-                  <div>
-                    <h3 className="font-semibold">Machine Learning Intern - Data Insights Corp.</h3>
-                    <p className="text-sm text-muted-foreground">Summer 2022</p>
-                    <ul className="list-disc pl-5 mt-2 text-muted-foreground">
-                      <li>Developed a predictive model to forecast customer churn, resulting in a 10% reduction in churn rate.</li>
-                      <li>Cleaned and preprocessed large datasets to prepare them for modeling.</li>
-                    </ul>
+                </AccordionContent>
+              </AccordionItem>
+            </Card>
+            <Card className="bg-secondary/50">
+              <AccordionItem value="item-2" className="border-b-0">
+                <AccordionTrigger className="text-xl font-headline p-6 hover:no-underline">Work Experience</AccordionTrigger>
+                <AccordionContent>
+                  <div className="grid gap-4 px-6 pb-6">
+                    <div>
+                      <h3 className="font-semibold">AI Research Intern - Innovate AI</h3>
+                      <p className="text-sm text-muted-foreground">Summer 2023</p>
+                      <ul className="list-disc pl-5 mt-2 text-muted-foreground">
+                        <li>Worked on developing and implementing novel deep learning models for natural language understanding tasks.</li>
+                        <li>Contributed to a research paper on transfer learning that was accepted to a top-tier conference.</li>
+                        <li>Collaborated with senior researchers to design and conduct experiments.</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold">Machine Learning Intern - Data Insights Corp.</h3>
+                      <p className="text-sm text-muted-foreground">Summer 2022</p>
+                      <ul className="list-disc pl-5 mt-2 text-muted-foreground">
+                        <li>Developed a predictive model to forecast customer churn, resulting in a 10% reduction in churn rate.</li>
+                        <li>Cleaned and preprocessed large datasets to prepare them for modeling.</li>
+                      </ul>
+                    </div>
                   </div>
-                </div>
-              </AccordionContent>
-            </AccordionItem>
-             <AccordionItem value="item-3">
-              <AccordionTrigger className="text-xl font-headline">Hackathons</AccordionTrigger>
-              <AccordionContent>
-                 <div className="grid gap-4">
-                  <div>
-                    <h3 className="font-semibold">Winner - HackAI 2023</h3>
-                    <p className="text-sm text-muted-foreground">Developed an AI-powered solution for early-stage crop disease detection.</p>
+                </AccordionContent>
+              </AccordionItem>
+            </Card>
+            <Card className="bg-secondary/50">
+               <AccordionItem value="item-3" className="border-b-0">
+                <AccordionTrigger className="text-xl font-headline p-6 hover:no-underline">Hackathons</AccordionTrigger>
+                <AccordionContent>
+                   <div className="grid gap-4 px-6 pb-6">
+                    <div>
+                      <h3 className="font-semibold">Winner - HackAI 2023</h3>
+                      <p className="text-sm text-muted-foreground">Developed an AI-powered solution for early-stage crop disease detection.</p>
+                    </div>
+                     <div>
+                      <h3 className="font-semibold">Finalist - CodeFest 2022</h3>
+                      <p className="text-sm text-muted-foreground">Built a real-time sign language translation app using computer vision.</p>
+                    </div>
                   </div>
-                   <div>
-                    <h3 className="font-semibold">Finalist - CodeFest 2022</h3>
-                    <p className="text-sm text-muted-foreground">Built a real-time sign language translation app using computer vision.</p>
-                  </div>
-                </div>
-              </AccordionContent>
-            </AccordionItem>
+                </AccordionContent>
+              </AccordionItem>
+            </Card>
           </Accordion>
           <div className="text-center mt-8">
             <Button asChild size="lg">

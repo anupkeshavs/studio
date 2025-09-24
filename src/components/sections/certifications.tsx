@@ -22,7 +22,7 @@ const certifications = [
   {
     title: 'Natural Language Processing and Text-Mining',
     issuer: 'Simplilearn',
-    image: '/nlp.png',
+    image: '/nlp.jpg',
     credentialLink: '#',
     aiHint: 'NLP certificate',
   },
