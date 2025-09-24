@@ -8,21 +8,21 @@ const certifications = [
   {
     title: 'Machine Learning By Stanford AI',
     issuer: 'Coursera',
-    image: 'https://picsum.photos/seed/coursera/150/150',
+    image: '/ml.png',
     credentialLink: '#',
     aiHint: 'Coursera logo',
   },
   {
     title: 'Basics Of Computer Networks',
     issuer: 'Great Learning',
-    image: 'https://picsum.photos/seed/great-learning/150/150',
+    image: '/cn.png',
     credentialLink: '#',
     aiHint: 'network certificate',
   },
   {
     title: 'Natural Language Processing and Text-Mining',
     issuer: 'Simplilearn',
-    image: 'https://picsum.photos/seed/simplilearn/150/150',
+    image: '/nlp.png',
     credentialLink: '#',
     aiHint: 'NLP certificate',
   },
@@ -51,7 +51,7 @@ export default function Certifications() {
                   className="rounded-full mb-4"
                   data-ai-hint={cert.aiHint}
                 />
-              <CardHeader className="p-0 flex-grow">
+              <CardHeader className="p-0 flex-grow min-h-[80px]">
                 <CardTitle>{cert.title}</CardTitle>
                 <CardDescription>{cert.issuer}</CardDescription>
               </CardHeader>
