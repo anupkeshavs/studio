@@ -42,13 +42,13 @@ export default function Experience() {
                 <AccordionContent>
                   <div className="px-6 pb-6">
                     <div className="relative pl-8">
-                      <div className="absolute left-0 top-0 h-full w-0.5 bg-primary/50"></div>
+                      <div className="absolute left-[1px] top-0 h-full w-0.5 bg-primary/50"></div>
                       {educationHistory.map((edu, index) => (
-                        <div key={index} className="mb-8 relative">
-                          <div className="absolute -left-4 top-0 flex h-8 w-8 items-center justify-center rounded-full bg-primary">
+                        <div key={index} className="mb-8 flex items-start gap-4">
+                          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary -translate-x-[calc(50%_+_1px)] shrink-0">
                             {edu.icon}
                           </div>
-                          <div className="pl-4">
+                          <div className="flex-grow">
                             <h3 className="font-bold text-lg">{edu.institution}</h3>
                             <p className="text-primary font-semibold">{edu.degree}</p>
                             <p className="text-sm text-muted-foreground mb-2">{edu.years}</p>
@@ -86,7 +86,7 @@ export default function Experience() {
                   </div>
                 </AccordionContent>
               </AccordionItem>
-            </Card>
+            </card>
           </Accordion>
           <div className="text-center mt-8">
             <Button asChild size="lg">
