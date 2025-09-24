@@ -18,7 +18,7 @@ export default function Experience() {
         </div>
         <div className="mx-auto grid max-w-5xl items-start gap-8 py-12">
           <Accordion type="single" collapsible className="w-full space-y-4">
-            <Card className="bg-secondary/50">
+            <Card className="bg-secondary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/50">
               <AccordionItem value="item-1" className="border-b-0">
                 <AccordionTrigger className="text-xl font-headline font-bold p-6 hover:no-underline">Education</AccordionTrigger>
                 <AccordionContent>
@@ -30,7 +30,7 @@ export default function Experience() {
                 </AccordionContent>
               </AccordionItem>
             </Card>
-            <Card className="bg-secondary/50">
+            <Card className="bg-secondary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/50">
               <AccordionItem value="item-2" className="border-b-0">
                 <AccordionTrigger className="text-xl font-headline font-bold p-6 hover:no-underline">Work Experience</AccordionTrigger>
                 <AccordionContent>
