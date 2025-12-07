@@ -75,12 +75,11 @@ export default function Experience() {
                       </ul>
                     </div>
                     <div>
-                      <h3 className="font-semibold">AI Research Intern - Innovate AI</h3>
-                      <p className="text-sm text-muted-foreground">Summer 2023</p>
+                      <h3 className="font-semibold">Salesforce Analyst - InfoCareer Private Limited</h3>
+                      <p className="text-sm text-muted-foreground">June 2024 - July 2024</p>
                       <ul className="list-disc pl-5 mt-2 text-muted-foreground">
-                        <li>Worked on developing and implementing novel deep learning models for natural language understanding tasks.</li>
-                        <li>Contributed to a research paper on transfer learning that was accepted to a top-tier conference.</li>
-                        <li>Collaborated with senior researchers to design and conduct experiments.</li>
+                        <li>Managed 100+ customer records in Salesforce CRM, achieving 98% data accuracy and improving workflow efficiency by 15% through enhanced lead management and reporting processes.</li>
+                        <li>Collaborated with cross-functional teams to enhance client relationship management and ensure seamless implementation of system updates and knowledge sharing initiatives.</li>
                       </ul>
                     </div>
                     <div>
