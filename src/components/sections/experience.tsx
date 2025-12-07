@@ -44,7 +44,7 @@ export default function Experience() {
                     <div className="relative pl-8">
                       <div className="absolute left-0 top-0 h-full w-0.5 bg-border translate-x-4"></div>
                       {educationHistory.map((edu, index) => (
-                         <div key={index} className="relative flex items-start gap-4 mb-10">
+                         <div key={index} className="relative flex items-start gap-4 mb-10 ml-4">
                            <div className="absolute left-0 top-1 w-8 h-8 bg-primary rounded-full flex items-center justify-center translate-x-0 ring-4 ring-background">
                             {edu.icon}
                           </div>
@@ -68,11 +68,10 @@ export default function Experience() {
                   <div className="grid gap-4 px-6 pb-6">
                     <div>
                       <h3 className="font-semibold">Data Analytics Intern - Cholayil Private Limited</h3>
-                      <p className="text-sm text-muted-foreground">Summer 2024</p>
+                      <p className="text-sm text-muted-foreground">August 2025 - September 2025</p>
                       <ul className="list-disc pl-5 mt-2 text-muted-foreground">
-                        <li>Led a project to analyze customer purchasing behavior, identifying key trends and segments.</li>
-                        <li>Developed interactive dashboards in Power BI to visualize sales data and track marketing campaign performance.</li>
-                        <li>Presented findings to the marketing team, providing actionable insights that informed future strategies.</li>
+                        <li>Developed interactive Power BI dashboards with filters and drill-through reports, enhancing usability for 100+ users and enabling real-time data updates from embedded databases.</li>
+                        <li>Consolidated and analyzed 1M+ rows of data from multiple sources, automating reporting workflows to reduce reporting time by 40% and improve decision-making speed.</li>
                       </ul>
                     </div>
                     <div>
