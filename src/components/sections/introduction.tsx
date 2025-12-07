@@ -25,7 +25,7 @@ export default function Introduction() {
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <Link href="https://drive.google.com/file/d/1_mp6WPjK2UlKsxmtCiwS94geeOpr6fKt/view?usp=sharing" target="_blank">
+              <Link href="https://drive.google.com/file/d/1O-4wG1x5z5NnNz6f-1P-QTHCN3-Vbm9y/view?usp=sharing" target="_blank">
                 <FileText className="mr-2 h-4 w-4" /> View My Resume
               </Link>
             </Button>
