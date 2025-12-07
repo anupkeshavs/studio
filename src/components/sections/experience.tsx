@@ -48,7 +48,7 @@ export default function Experience() {
                            <div className="absolute left-0 top-1 w-8 h-8 bg-primary rounded-full flex items-center justify-center translate-x-0 ring-4 ring-background">
                             {edu.icon}
                           </div>
-                           <div className="pl-8 flex-grow">
+                           <div className="pl-12 flex-grow">
                             <h3 className="font-bold text-lg">{edu.institution}</h3>
                             <p className="text-primary font-semibold">{edu.degree}</p>
                             <p className="text-sm text-muted-foreground mb-2">{edu.years}</p>
