@@ -48,7 +48,7 @@ export default function Experience() {
                            <div className="absolute left-0 top-1 w-8 h-8 bg-primary rounded-full flex items-center justify-center translate-x-0 ring-4 ring-background">
                             {edu.icon}
                           </div>
-                           <div className="pl-12 flex-grow">
+                           <div className="pl-8 flex-grow">
                             <h3 className="font-bold text-lg">{edu.institution}</h3>
                             <p className="text-primary font-semibold">{edu.degree}</p>
                             <p className="text-sm text-muted-foreground mb-2">{edu.years}</p>
@@ -63,9 +63,18 @@ export default function Experience() {
             </Card>
             <Card className="bg-secondary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/50">
               <AccordionItem value="item-2" className="border-b-0">
-                <AccordionTrigger className="text-xl font-headline font-bold p-6 hover:no-underline">Work Experience</AccordionTrigger>
+                <AccordionTrigger className="text-xl font-headline font-bold p-6 hover:no-underline">Internship Experience</AccordionTrigger>
                 <AccordionContent>
                   <div className="grid gap-4 px-6 pb-6">
+                    <div>
+                      <h3 className="font-semibold">Data Analytics Intern - Cholayil Private Limited</h3>
+                      <p className="text-sm text-muted-foreground">Summer 2024</p>
+                      <ul className="list-disc pl-5 mt-2 text-muted-foreground">
+                        <li>Led a project to analyze customer purchasing behavior, identifying key trends and segments.</li>
+                        <li>Developed interactive dashboards in Power BI to visualize sales data and track marketing campaign performance.</li>
+                        <li>Presented findings to the marketing team, providing actionable insights that informed future strategies.</li>
+                      </ul>
+                    </div>
                     <div>
                       <h3 className="font-semibold">AI Research Intern - Innovate AI</h3>
                       <p className="text-sm text-muted-foreground">Summer 2023</p>
