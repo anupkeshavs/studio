@@ -82,14 +82,6 @@ export default function Experience() {
                         <li>Collaborated with cross-functional teams to enhance client relationship management and ensure seamless implementation of system updates and knowledge sharing initiatives.</li>
                       </ul>
                     </div>
-                    <div>
-                      <h3 className="font-semibold">Machine Learning Intern - Data Insights Corp.</h3>
-                      <p className="text-sm text-muted-foreground">Summer 2022</p>
-                      <ul className="list-disc pl-5 mt-2 text-muted-foreground">
-                        <li>Developed a predictive model to forecast customer churn, resulting in a 10% reduction in churn rate.</li>
-                        <li>Cleaned and preprocessed large datasets to prepare them for modeling.</li>
-                      </ul>
-                    </div>
                   </div>
                 </AccordionContent>
               </AccordionItem>
